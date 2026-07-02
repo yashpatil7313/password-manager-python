@@ -7,7 +7,7 @@ A simple command-line Password Manager built using Python. This project allows u
 ## 📸 Project Preview
 
 ![Password Manager Output](password_manager.png)
-![Password Manager Output](textfile.png)
+![Password Manager Output](txtfile.png)
 
 
 
